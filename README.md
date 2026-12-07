@@ -2,4 +2,5 @@
   </a>
 </p>
 
-readmes dont like to f**king work for me so until i figure out what the eff s wrong itll js be an image.
+
+ㅤㅤㅤㅤ<p align="center">[rntry](https://rentry.co/courierboy) [prns](https://pronouns.cc/mcctavish)
