@@ -1,6 +1,4 @@
-<p align="center"><img width="340" height="340" alt="Untitled443_20261207172006" src="https://github.com/user-attachments/assets/e53915d2-2f74-4db1-b332-22ec4662b164" />
-  </a>
+<p align="center"><img width="350" src="https://64.media.tumblr.com/2737316b88a7ec7528a65c591816bf89/93b167f0a50658f9-9d/s500x750/e4f2c96c38423ef53aa9377500571d8e14a1a690.pnj" />
 </p>
-
 
 ㅤㅤㅤㅤ<p align="center">[rntry](https://rentry.co/courierboy) [prns](https://pronouns.cc/mcctavish)
